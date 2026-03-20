@@ -1,0 +1,27 @@
+{
+  "name": "homework/backend-api",
+  "description": "Simple PHP API for Vue + Vuetify frontend",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "slim/slim": "^4.14",
+    "slim/psr7": "^1.7"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "serve": "php -S localhost:8000 -t public",
+    "test": "phpunit --testdox"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^13.0"
+  }
+}
